@@ -16,11 +16,11 @@ import org.junit.jupiter.api.extension.RegisterExtension;
 import io.quarkiverse.shedlock.providers.jdbc.runtime.JdbcSchedulerLock;
 import io.quarkus.builder.Version;
 import io.quarkus.maven.dependency.Dependency;
-import io.quarkus.test.QuarkusUnitTest;
+import io.quarkus.test.QuarkusExtensionTest;
 
 class ShouldFailWhenUsedDataSourceIsNotPresentTest {
     @RegisterExtension
-    static final QuarkusUnitTest unitTest = new QuarkusUnitTest()
+    static final QuarkusExtensionTest unitTest = new QuarkusExtensionTest()
             .setArchiveProducer(() -> ShrinkWrap.create(JavaArchive.class)
                     // language=properties
                     .addAsResource(new StringAsset("""

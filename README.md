@@ -25,6 +25,15 @@ ShedLock makes sure that your scheduled tasks are executed at most once at the s
 
 The documentation for this extension can be found [here](https://docs.quarkiverse.io/quarkus-shedlock/dev/index.html).
 
+## Compatibility
+
+| Quarkus Shedlock version | Quarkus version | Branch |
+| ------------------------ | --------------- | ------ |
+| 0.0.x                    | 3.34.3+         | `3.x`  |
+| next release from `main` | 4.0.1+          | `main` |
+
+`main` targets Quarkus 4 and requires JDK 21. If you are still on Quarkus 3, stay on 0.0.x, which is maintained from the `3.x` branch.
+
 
 
 ## Contributors ✨
