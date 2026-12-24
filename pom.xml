@@ -26,7 +26,7 @@
     </modules>
     <properties>
         <quarkus.version>4.0.1</quarkus.version>
-        <shedlock.version>7.12.0</shedlock.version>
+        <shedlock.version>7.13.0</shedlock.version>
     </properties>
     <dependencyManagement>
         <dependencies>
